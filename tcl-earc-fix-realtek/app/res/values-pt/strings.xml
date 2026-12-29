@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">TCL eARC Fix</string>
+  <string name="status">Status: %1$s</string>
+  <string name="port">Porta HDMI do eARC: HDMI %1$d (aperte para trocar)</string>
+  <string name="lpcm_on">LPCM multicanal (5.1/7.1): LIGADO</string>
+  <string name="lpcm_off">LPCM multicanal (5.1/7.1): DESLIGADO</string>
+  <string name="apply">Aplicar agora</string>
+  <string name="hint">Roda em segundo plano. Na TV: eARC Ligado, Saída de áudio digital = Bypass.\nEnviando: %1$s</string>
+  <string name="notif">Correção eARC ativa</string>
+  <string name="enabled_on">Correção: ATIVA (aperte para pausar)</string>
+  <string name="enabled_off">Correção: PAUSADA (aperte para ativar; desligue/ligue o eARC para reverter)</string>
+  <string name="mat_on">Dolby Atmos (MAT): LIGADO</string>
+  <string name="mat_off">Dolby Atmos (MAT): DESLIGADO (Atmos só via DD+, se a fonte mandar)</string>
+  <string name="lang">Idioma: Português (Brasil) (aperte para English)</string>
+</resources>
